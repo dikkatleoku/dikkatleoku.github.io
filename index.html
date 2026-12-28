@@ -40,9 +40,6 @@
   .s1 .shot { --shot: #dce9f4; } .s2 .shot { --shot: #e8e4da; } .s3 .shot { --shot: #ffffff; } .s4 .shot { --shot: #050918; } .s5 .shot { --shot: #3a0c12; }
   .site p { margin: 0; text-align: center; }
   .s1 { --accent: var(--c1); } .s2 { --accent: var(--c2); } .s3 { --accent: var(--c3); } .s4 { --accent: var(--c4); } .s5 { --accent: var(--c5); }
-  /* en altta ziyaret sayacı (hits.sh): sayfa her açıldığında bir artar */
-  .sayac { text-align: center; padding: 0 1.25rem 2rem; line-height: 0; }
-  .sayac img { height: 22px; width: auto; }
   @media (min-width: 721px) { .site:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - .625rem); } }
   @media (max-width: 720px) { main { padding: 1.5rem 1rem; } .sites { grid-template-columns: minmax(0, 1fr); } }
 </style>
@@ -94,11 +91,5 @@
     </li>
   </ul>
 </main>
-<footer class="sayac">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://hits.sh/dikkatleoku.github.io.svg?style=flat-square&amp;label=ziyaret&amp;labelColor=21262d&amp;color=30363d">
-    <img src="https://hits.sh/dikkatleoku.github.io.svg?style=flat-square&amp;label=ziyaret&amp;labelColor=5b6470&amp;color=1f6feb" alt="Bu sayfanın ziyaret sayısı" referrerpolicy="no-referrer">
-  </picture>
-</footer>
 </body>
 </html>
