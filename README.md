@@ -2,7 +2,7 @@
 
 https://dikkatleoku.github.io adresindeki giriş sayfası: yayındaki sitelerin bağlantıları.
 
-- [semavat](https://dikkatleoku.github.io/semavat/): Okumayı Öğreniyorum (lise öğrencileri için sunum)
+- [semavat](https://dikkatleoku.github.io/semavat/): Dikkatle Oku (lise öğrencileri için sunum)
 - [insan](https://dikkatleoku.github.io/insan/): İnsan (lise öğrencileri için sunum: hücre, ana rahmindeki gelişme)
 - [sanattaki-intizam](https://dikkatleoku.github.io/sanattaki-intizam/): Sanattaki İntizam
 - [tarih1931](https://dikkatleoku.github.io/tarih1931/): 1931 Resmî Tarih Kitabı ile Kur'an: 16 Kart
